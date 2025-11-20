@@ -2,7 +2,7 @@ import java.util.Scanner;
 import net.objecthunter.exp4j.Expression;
 import net.objecthunter.exp4j.ExpressionBuilder;
 
-public class test {
+public class main {
     public static double inputApproachesX() {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the value that x approaches (for example, 2):");
