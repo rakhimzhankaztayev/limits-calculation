@@ -59,4 +59,9 @@ Enter the value that x approaches (for example, 2):
 You entered x approaches: 2.000000
 
 Approximate limit of '(x^2-4)/(x-2)' as x approaches 2.000000 is: 4.000000
+
+======
+Answer is:
+4.000000
+======
 ```
