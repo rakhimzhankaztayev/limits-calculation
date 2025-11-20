@@ -40,6 +40,10 @@ public class main {
             double limit = (left + right) / 2;
 
             System.out.printf("Approximate limit of '%s' as x approaches %.6f is: %.6f\n", function, x, limit);
+            System.out.println("======");
+            System.out.println("Answer is:");
+            System.out.println(limit);
+            System.out.println("======");
         } catch (Exception e) {
             System.out.println("Could not evaluate limit for expression: " + function);
             e.printStackTrace();
